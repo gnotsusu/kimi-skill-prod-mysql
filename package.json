@@ -1,0 +1,26 @@
+{
+  "name": "kimi-skill-prod-mysql",
+  "version": "1.0.0",
+  "description": "Install prod-mysql skill for Kimi CLI",
+  "main": "index.js",
+  "bin": {
+    "kimi-skill-prod-mysql": "./bin/install.js",
+    "install-kimi-skill-prod-mysql": "./bin/install.js"
+  },
+  "scripts": {
+    "postinstall": "node bin/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "scripts/",
+    "bin/"
+  ],
+  "keywords": [
+    "kimi",
+    "kimi-cli",
+    "skill",
+    "prod-mysql",
+    "mysql"
+  ],
+  "license": "MIT"
+}
